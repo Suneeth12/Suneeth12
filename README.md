@@ -1,4 +1,4 @@
-# I am Suneeth Reddy 👨‍💻
+# I'm Suneeth Reddy 👨‍💻
 
 **Data Scientist | Machine Learning Developer**
 
@@ -60,7 +60,7 @@ I am a dedicated Data Scientist with expertise in machine learning models, compu
 
 ### 1. 🎬 Face Recognition System (Deep Learning)
 **Role:** Data Scientist & ML Engineer  
-**Repository:** [GitHub](https://github.com/Suneeth12)
+**Repository:** [GitHub](https://github.com/Suneeth12/Face-Recognition-System)
 
 **Problem Statement:** Deploy real-time facial recognition for security systems with high accuracy in challenging conditions (low-light, partial visibility).
 
@@ -82,7 +82,7 @@ I am a dedicated Data Scientist with expertise in machine learning models, compu
 
 ### 2. 🥊 Real-Time Fight Detection System (Object Detection)
 **Role:** Data Scientist & Computer Vision Engineer  
-**Repository:** [GitHub](https://github.com/Suneeth12)
+**Repository:** [GitHub](https://github.com/Suneeth12/Real-Time-Fight-Detection-System)
 
 **Problem Statement:** Develop real-time surveillance system to detect aggressive interactions for security and safety monitoring.
 
@@ -106,7 +106,7 @@ I am a dedicated Data Scientist with expertise in machine learning models, compu
 
 ### 3. 📈 Urban Traffic Congestion Prediction (Time-Series ML) — **Capstone Project**
 **Role:** Data Scientist (Full ML Pipeline)  
-**Repository:** [GitHub](https://github.com/Suneeth12/UrbanTrafficPrediction)
+**Repository:** [GitHub](https://github.com/Suneeth12/Urban-Traffic-Congestion-Prediction-System-1)
 
 **Problem Statement:** Predict urban traffic flow 30 minutes ahead for intelligent transportation systems and real-time traffic management.
 
@@ -132,7 +132,8 @@ I am a dedicated Data Scientist with expertise in machine learning models, compu
 
 ### 4. 📊 Power BI Sales Analytics Dashboard
 **Role:** Data Analyst & Data Scientist  
-**Tools:** Power BI | Excel | SQL
+**Tools:** Power BI | Excel | SQL                                                                                                                                                                                  
+**Repository:** [GitHub](https://github.com/Suneeth12/Powerbi-dashboard)
 
 **Problem Statement:** Analyze 25,000+ e-commerce orders to identify sales trends, profit drivers, and optimization opportunities.
 
