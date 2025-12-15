@@ -14,7 +14,6 @@ I am a dedicated Data Scientist with expertise in machine learning models, compu
 - 🧠 **97% accuracy** in face detection systems using CNN-based deep learning models
 - 🎯 **91% accuracy** in fight detection using object detection and spatial analysis
 - 📊 **CNN-LSTM traffic prediction model** trained on 50K+ samples with real-time API deployment
-- 💼 **Seeking Data Scientist positions** at leading tech companies (TCS, Infosys, Wipro, Cognizant)
 
 ---
 
