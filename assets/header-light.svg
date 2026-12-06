@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Suneeth Reddy Peddamallu — AI and Python Backend Engineer">
+  <rect width="900" height="220" rx="12" fill="#F6F7F9"/>
+  <rect x="0.5" y="0.5" width="899" height="219" rx="11.5" fill="none" stroke="#D8DEE7"/>
+
+  <!-- Architectural signal graph -->
+  <g fill="none" stroke="#D1D9E4" stroke-width="1.2">
+    <path d="M580 56 H685 L715 86 H836"/>
+    <path d="M610 110 H745 L775 86"/>
+    <path d="M610 110 L655 156 H810"/>
+    <path d="M715 86 L745 156"/>
+  </g>
+  <g fill="none" stroke="#C8431F" stroke-width="1.6">
+    <path d="M580 56 H685 L715 86 H775"/>
+  </g>
+  <circle cx="580" cy="56" r="4.5" fill="#101620"/>
+  <circle cx="685" cy="56" r="3.5" fill="#C8431F"/>
+  <circle cx="715" cy="86" r="5" fill="#C8431F"/>
+  <circle cx="775" cy="86" r="4" fill="#101620"/>
+  <circle cx="836" cy="86" r="3.5" fill="#A9B5C7"/>
+  <circle cx="610" cy="110" r="3.5" fill="#A9B5C7"/>
+  <circle cx="655" cy="156" r="3.5" fill="#A9B5C7"/>
+  <circle cx="745" cy="156" r="4" fill="#495464"/>
+  <circle cx="810" cy="156" r="3.5" fill="#A9B5C7"/>
+
+  <!-- Precision geometric monogram mark -->
+  <g transform="translate(44, 46)">
+    <rect width="40" height="40" rx="8" fill="#101620"/>
+    <path d="M27 13 H16 L13 16 V19 L16 21 H24 L27 23 V26 L24 28 H13" fill="none" stroke="#F6F7F9" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+    <circle cx="27" cy="13" r="2.6" fill="#E6643E"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="102" y="64" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.4" fill="#101620">Suneeth Reddy Peddamallu</text>
+  <text x="102" y="86" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#495464">AI &amp; Python Backend Engineer · Bengaluru / Hyderabad, India</text>
+
+  <line x1="44" y1="116" x2="540" y2="116" stroke="#D8DEE7" stroke-width="1"/>
+
+  <text x="44" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1E293B">Python · FastAPI · PostgreSQL (pgvector) · MCP · Deterministic LLM Evals</text>
+  <text x="44" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#495464">Merged Upstream: ClickHouse/loom · fallow-rs/fallow (3 PRs) · punkpeye/fastmcp</text>
+
+  <circle cx="49" cy="193" r="3.5" fill="#C8431F"/>
+  <text x="61" y="197" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#495464">VIT-AP B.Tech CSE '26 (8.79/10) · suneeth.live</text>
+</svg>
