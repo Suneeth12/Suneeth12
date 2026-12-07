@@ -1,9 +1,9 @@
 # Suneeth Reddy Peddamallu
 
-**AI & Python Backend Engineer** · Bengaluru / Hyderabad, India  
+**AI Engineer (Python)** · Bengaluru / Hyderabad, India  
 VIT-AP B.Tech CSE '26 (`8.79 CGPA`, `0` backlogs) · [suneeth.live](https://suneeth.live) · [LinkedIn](https://linkedin.com/in/suneeth-reddy-peddamallu) · [LeetCode](https://leetcode.com/u/suneeth2005) · [CodeChef](https://codechef.com/users/suneethreddy)
 
-I build Python backends, AST-guarded Model Context Protocol (MCP) servers, hybrid RAG retrieval engines, and deterministic CI evaluation gates.
+I build Python AI systems: AST-guarded Model Context Protocol (MCP) servers, hybrid RAG retrieval engines, and deterministic CI evaluation gates.
 
 ---
 
