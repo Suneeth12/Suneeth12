@@ -20,7 +20,7 @@ Building reliable **Python & Applied AI backend systems** — strict tool/schema
 
 ### Active Public Build Queue (2026)
 
-- **`sql-gate-mcp`** *(in progress)* — Read-only PostgreSQL + SQLite MCP server using `sqlglot` AST guards (`COPY`/`DO $$`/writable CTE blocking), `SET TRANSACTION READ ONLY`, `EXPLAIN (FORMAT JSON)` cost caps, FastAPI, and a 25-trace CI replay eval gate.
+- [**`sql-gate-mcp`**](https://github.com/Suneeth12/sql-gate-mcp) *(Shipped · Postgres 17 CI · 25/25 Evals)* — Read-only PostgreSQL + SQLite MCP server using `sqlglot` AST guards (`COPY`/`DO $$`/writable CTE blocking), `SET TRANSACTION READ ONLY`, `EXPLAIN (FORMAT JSON)` cost caps, FastAPI, and a 25-trace CI replay eval gate.
 - **`ctx-pack`** *(planned next)* — Token-budgeted hybrid BM25 + `pgvector` HNSW Reciprocal Rank Fusion context compiler with exact `file:line` citations, insufficient-evidence refusal, and a 40-query offline A/B eval harness.
 - **`trace-gate`** *(planned)* — Zero-dependency JSONL/SQLite agent trace replay, failure harvester, and GitHub Actions CI regression gate.
 
