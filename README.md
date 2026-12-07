@@ -1,37 +1,37 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="Suneeth Reddy Peddamallu — AI & Python Backend Engineer" src="./assets/header-dark.svg" width="100%" />
-  </picture>
-</p>
+# Suneeth Reddy Peddamallu
 
-<p align="center">
-  <a href="https://suneeth.live"><strong>suneeth.live</strong></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/suneeth-reddy-peddamallu">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/suneeth2005">LeetCode</a> &nbsp;·&nbsp;
-  <a href="https://codechef.com/users/suneethreddy">CodeChef</a> &nbsp;·&nbsp;
-  <a href="mailto:suneethreddy2005@gmail.com">suneethreddy2005@gmail.com</a>
-</p>
+**AI & Python Backend Engineer** · Bengaluru / Hyderabad, India  
+VIT-AP B.Tech CSE '26 (`8.79 CGPA`, `0` backlogs) · [suneeth.live](https://suneeth.live) · [LinkedIn](https://linkedin.com/in/suneeth-reddy-peddamallu) · [LeetCode](https://leetcode.com/u/suneeth2005) · [CodeChef](https://codechef.com/users/suneethreddy)
+
+I build Python backends, AST-guarded Model Context Protocol (MCP) servers, hybrid RAG retrieval engines, and deterministic CI evaluation gates.
 
 ---
 
-Final-year B.Tech CSE student at **VIT-AP (`8.79 / 10`)**, based in **Bengaluru / Hyderabad, India**, focused on **Python backend engineering, PostgreSQL safety boundaries, Model Context Protocol (MCP) tooling, and deterministic CI evaluation**.
+### Public Engineering Builds (Live CI)
 
-### Engineering Build & Learning Lab
-
-- [**`sql-gate-mcp`**](https://github.com/Suneeth12/sql-gate-mcp) *(Python 3.12 · MCP 2.x · FastAPI · PostgreSQL 17 CI)* — Hands-on systems build and learning lab enforcing defense-in-depth read-only SQL execution for LLM agents: Pydantic v2 `extra="forbid"`, recursive `sqlglot` AST guards (blocking writable CTEs, `COPY`, `DO $$`, `pg_sleep`, `CROSS JOIN`), `EXPLAIN (FORMAT JSON)` cost ceilings, `SET TRANSACTION READ ONLY` + `statement_timeout`, immutable JSONL audit logs, and a **25/25 adversarial + analytics CI eval suite**.
-
-### Selected Open-Source Contributions (Merged Upstream)
-
-| Repository | Pull Requests | Scope & Engineering Change |
+| Repository | What It Does | Verification |
 | :--- | :--- | :--- |
-| [**`ClickHouse/loom`**](https://github.com/ClickHouse/loom/pull/2171) | `#2171` *(Python)* | Recursive unknown-key rejection for nested object schemas in `memory.apply` (`285/285` tests passing). |
-| [**`fallow-rs/fallow`**](https://github.com/fallow-rs/fallow/pulls?q=author%3ASuneeth12) | `#5843`, `#5749`, `#5691` *(Rust)* | Barrel re-export provenance (`chain_origin_edges`), linear-time `O(n)` balanced `${...}` shell parameter parsing, and chained constructor AST unwrapping (`new m.Widget().used()`). |
-| [**`punkpeye/fastmcp`**](https://github.com/punkpeye/fastmcp/pull/582) | `#582` *(TypeScript · v4.30.3)* | Propagated verified OAuth proxy token claims onto `OAuthSession` for authenticated MCP tool handlers. |
+| **[sql-gate-mcp](https://github.com/Suneeth12/sql-gate-mcp)** | Layered read-only SQL MCP 2.x server & FastAPI gateway (`sqlglot` AST guard, `EXPLAIN` cost cap, `SET TRANSACTION READ ONLY`, JSONL audit) | Green live `postgres:17` CI (`25/25` eval traces: `15/15` SQL attacks blocked, `10/10` analytics passed) |
+| **[ctx-pack](https://github.com/Suneeth12/ctx-pack)** | Zero-SaaS hybrid retrieval CLI & FastAPI `/pack` engine fusing SQLite FTS5 BM25 + 512-dim cosine vectors via Reciprocal Rank Fusion (`k=60`) | Green CI 40-query A/B benchmark (`Hybrid MRR@5 0.9667` > `Dense 0.9333` > `Lexical 0.9000`, `10/10` refusals) |
+| **[eval-gate](https://github.com/Suneeth12/eval-gate)** | Deterministic CI/CD regression gateway for LLM & MCP JSONL traces detecting secret/PII leaks, tool loops, schema drift, and p95 latency/cost regressions | Green CI (`PASS` exit `0` on clean bundle, `FAIL` exit `1` on regressed/adversarial bundle) |
+
+---
+
+### Merged Open-Source Contributions (`5` Upstream PRs)
+
+| Repository | Pull Requests | Engineering Scope |
+| :--- | :--- | :--- |
+| **[ClickHouse/loom](https://github.com/ClickHouse/loom/pull/2171)** (`Python`) | `#2171` | Recursive unknown-key rejection inside nested object schemas for `memory.apply` (`+138` prod LOC; `285/285` tests passing) |
+| **[fallow-rs/fallow](https://github.com/fallow-rs/fallow/pulls?q=author%3ASuneeth12)** (`Rust`) | `#5843`, `#5749`, `#5691` | `chain_origin_edges` barrel re-export provenance, linear-time `O(n)` balanced `${...}` shell expansion parsing, and `member_chain_name` AST constructor unwrapping |
+| **[punkpeye/fastmcp](https://github.com/punkpeye/fastmcp/pull/582)** (`TypeScript`) | `#582` (`v4.30.3`) | Propagated extracted OAuth proxy token claims onto `OAuthSession` across the MCP authentication boundary (`+131/-2` LOC) |
+
+---
 
 ### Core Stack
 
-- **Languages:** Python, SQL (PostgreSQL / SQLite), TypeScript, Rust, Java, Bash
-- **Backend & AI Systems:** FastAPI, Pydantic v2, `psycopg` v3, Model Context Protocol (MCP 2.x), `sqlglot`, Pytest, Deterministic CI Evals
-- **Infrastructure & Cloud:** Docker, Linux, Git, GitHub Actions, AWS (Certified Cloud Practitioner / Architecting), Microsoft Azure (DP-900), Oracle OCI 2025 GenAI & Data Science, MongoDB DBA
+- **Languages:** Python 3.12+, SQL (`PostgreSQL 17`, `SQLite`), TypeScript, Rust, Java (OOP), Bash
+- **AI, RAG & MCP:** Model Context Protocol (`MCP 2.x`), Hybrid Search (`FTS5 BM25` + Dense Cosine RRF), LLM CI Evals, Structured Outputs, `sqlglot`, PyTorch
+- **Backend & Cloud:** FastAPI, Pydantic v2, `psycopg` v3, Docker, Linux, GitHub Actions, Pytest, Ruff, AWS, Azure
+- **Certifications:** AWS Cloud Practitioner / Foundations / Architecting · Azure DP-900 · Oracle OCI 2025 GenAI & Data Science · MongoDB Intermediate DBA
+
+**Contact:** [suneethreddy2005@gmail.com](mailto:suneethreddy2005@gmail.com) · [Resume PDF](https://suneeth.live/Suneeth_Reddy_Peddamallu_Resume.pdf)
